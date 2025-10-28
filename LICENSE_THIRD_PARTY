@@ -1,0 +1,28 @@
+This package uses third-party libraries which may be distributed under different 
+licenses. We have attempted to list all of these third party libraries and 
+their licenses below.
+
+You must agree to the terms of these licenses, in addition to the DSpace 
+source code license, in order to use this software.
+
+--------------------------------------------------
+Third party libraries listed by License type
+[Format: Name - URL]
+--------------------------------------------------
+
+BSD License (http://www.opensource.org/licenses/BSD-3-Clause)
+	* scikit-learn (sklearn) - https://github.com/scikit-learn/scikit-learn/blob/main/COPYING
+	* pandas - https://github.com/pandas-dev/pandas/blob/main/LICENSE
+	* scipy - https://github.com/scipy/scipy/blob/main/LICENSE.txt
+	* rdkit - https://github.com/rdkit/rdkit/blob/master/license.txt
+
+MIT (http://www.opensource.org/licenses/MIT)
+	* PepMNet - https://github.com/danielgarzonotero/PepMNet/blob/main/LICENSE
+	* pytorch_geometric (pyg) - https://github.com/pyg-team/pytorch_geometric/blob/master/LICENSE
+  
+Other Open Source Licenses:
+	* biopython - Biopython License Agreement: https://github.com/biopython/biopython/blob/master/LICENSE.rst
+	* pytorch - Pytorch license: https://github.com/pytorch/pytorch/blob/main/LICENSE
+	* numpy - Numpy license: https://github.com/numpy/numpy/blob/main/LICENSE.txt
+
+----
