@@ -70,4 +70,4 @@ The original PepMNet w published by Daniel Garzon-Otero et al. is designed to wo
 
 #### Generalized Model
 
-`Mapping fragments of SMILES to HELM monomers (Ongoing)`
+`Mapping fragments of SMILES to HELM monomers (Ongoing)` 
